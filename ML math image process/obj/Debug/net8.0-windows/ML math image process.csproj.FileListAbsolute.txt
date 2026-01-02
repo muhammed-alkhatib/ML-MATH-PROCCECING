@@ -1,0 +1,321 @@
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ML math image process.exe
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ML math image process.dll.config
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ML math image process.deps.json
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ML math image process.runtimeconfig.json
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ML math image process.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ML math image process.pdb
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraCharts.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Charts.v25.1.Core.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.CodeParser.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Data.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Data.Desktop.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.DataAccess.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.DataAccess.v25.1.UI.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.DataVisualization.v25.1.Core.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Diagram.v25.1.Core.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Drawing.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraGauges.v25.1.Core.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Images.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Map.v25.1.Core.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Mvvm.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Office.v25.1.Core.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Pdf.v25.1.Core.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Pdf.v25.1.Drawing.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.PivotGrid.v25.1.Core.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Printing.v25.1.Core.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraReports.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.RichEdit.v25.1.Core.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.RichEdit.v25.1.Export.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.1.Core.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.1.Core.Desktop.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Sparkline.v25.1.Core.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.SpellChecker.v25.1.Core.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Spreadsheet.v25.1.Core.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraTreeMap.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.TreeMap.v25.1.Core.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Utils.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Utils.v25.1.UI.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraNavBar.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraWizard.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraCharts.v25.1.Extensions.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraCharts.v25.1.UI.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraCharts.v25.1.Wizard.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraDiagram.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraDialogs.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Dialogs.v25.1.Core.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraGantt.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraGauges.v25.1.Presets.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraGauges.v25.1.Win.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraGrid.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraMap.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraBars.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraEditors.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraLayout.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraPdfViewer.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraPivotGrid.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraPrinting.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraReports.v25.1.Extensions.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraRichEdit.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.1.Extensions.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.1.Reporting.Extensions.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.1.Reporting.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraSpellChecker.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraSpreadsheet.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraTreeList.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraTreeMap.v25.1.UI.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraVerticalGrid.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\DevExpress.Xpo.v25.1.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\Microsoft.Extensions.ObjectPool.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\System.Data.OleDb.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\System.Diagnostics.PerformanceCounter.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\System.Drawing.Common.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\System.Security.Cryptography.Xml.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\System.ServiceModel.Http.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\System.ServiceModel.NetFramingBase.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\System.ServiceModel.NetTcp.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\System.ServiceModel.Duplex.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\System.ServiceModel.Primitives.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\System.ServiceModel.Security.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\System.ServiceModel.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\cs\System.ServiceModel.Http.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\de\System.ServiceModel.Http.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\es\System.ServiceModel.Http.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\fr\System.ServiceModel.Http.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\it\System.ServiceModel.Http.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ja\System.ServiceModel.Http.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ko\System.ServiceModel.Http.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\pl\System.ServiceModel.Http.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.Http.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ru\System.ServiceModel.Http.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\tr\System.ServiceModel.Http.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.Http.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.Http.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\cs\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\de\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\es\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\fr\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\it\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ja\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ko\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\pl\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ru\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\tr\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\cs\System.ServiceModel.NetTcp.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\de\System.ServiceModel.NetTcp.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\es\System.ServiceModel.NetTcp.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\fr\System.ServiceModel.NetTcp.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\it\System.ServiceModel.NetTcp.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ja\System.ServiceModel.NetTcp.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ko\System.ServiceModel.NetTcp.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\pl\System.ServiceModel.NetTcp.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.NetTcp.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ru\System.ServiceModel.NetTcp.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\tr\System.ServiceModel.NetTcp.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.NetTcp.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.NetTcp.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\cs\System.ServiceModel.Primitives.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\de\System.ServiceModel.Primitives.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\es\System.ServiceModel.Primitives.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\fr\System.ServiceModel.Primitives.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\it\System.ServiceModel.Primitives.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ja\System.ServiceModel.Primitives.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ko\System.ServiceModel.Primitives.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\pl\System.ServiceModel.Primitives.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.Primitives.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\ru\System.ServiceModel.Primitives.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\tr\System.ServiceModel.Primitives.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.Primitives.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.Primitives.resources.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.OleDb.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math image process.csproj.AssemblyReference.cache
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML_math_image_process.Form1.resources
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math image process.csproj.GenerateResource.cache
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math image process.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math image process.AssemblyInfoInputs.cache
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math image process.AssemblyInfo.cs
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math image process.csproj.CoreCompileInputs.cache
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math .9C474F98.Up2Date
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math image process.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\obj\Debug\net8.0-windows\refint\ML math image process.dll
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math image process.pdb
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\obj\Debug\net8.0-windows\ML math image process.genruntimeconfig.cache
+C:\Users\amers\OneDrive\Desktop\7.Odev\ML math image process\ML math image process\obj\Debug\net8.0-windows\ref\ML math image process.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ML math image process.exe
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ML math image process.dll.config
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ML math image process.deps.json
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ML math image process.runtimeconfig.json
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ML math image process.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ML math image process.pdb
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraCharts.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Charts.v25.1.Core.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.CodeParser.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Data.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Data.Desktop.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.DataAccess.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.DataAccess.v25.1.UI.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.DataVisualization.v25.1.Core.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Diagram.v25.1.Core.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Drawing.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraGauges.v25.1.Core.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Images.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Map.v25.1.Core.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Mvvm.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Office.v25.1.Core.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Pdf.v25.1.Core.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Pdf.v25.1.Drawing.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.PivotGrid.v25.1.Core.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Printing.v25.1.Core.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraReports.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.RichEdit.v25.1.Core.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.RichEdit.v25.1.Export.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.1.Core.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.1.Core.Desktop.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Sparkline.v25.1.Core.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.SpellChecker.v25.1.Core.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Spreadsheet.v25.1.Core.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraTreeMap.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.TreeMap.v25.1.Core.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Utils.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Utils.v25.1.UI.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraNavBar.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraWizard.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraCharts.v25.1.Extensions.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraCharts.v25.1.UI.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraCharts.v25.1.Wizard.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraDiagram.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraDialogs.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Dialogs.v25.1.Core.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraGantt.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraGauges.v25.1.Presets.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraGauges.v25.1.Win.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraGrid.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraMap.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraBars.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraEditors.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraLayout.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraPdfViewer.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraPivotGrid.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraPrinting.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraReports.v25.1.Extensions.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraRichEdit.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.1.Extensions.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.1.Reporting.Extensions.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraScheduler.v25.1.Reporting.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraSpellChecker.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraSpreadsheet.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraTreeList.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraTreeMap.v25.1.UI.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.XtraVerticalGrid.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\DevExpress.Xpo.v25.1.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\Microsoft.Extensions.ObjectPool.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\System.Data.OleDb.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\System.Diagnostics.PerformanceCounter.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\System.Drawing.Common.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\System.Security.Cryptography.Xml.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\System.ServiceModel.Http.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\System.ServiceModel.NetFramingBase.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\System.ServiceModel.NetTcp.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\System.ServiceModel.Duplex.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\System.ServiceModel.Primitives.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\System.ServiceModel.Security.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\System.ServiceModel.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\cs\System.ServiceModel.Http.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\de\System.ServiceModel.Http.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\es\System.ServiceModel.Http.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\fr\System.ServiceModel.Http.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\it\System.ServiceModel.Http.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ja\System.ServiceModel.Http.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ko\System.ServiceModel.Http.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\pl\System.ServiceModel.Http.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.Http.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ru\System.ServiceModel.Http.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\tr\System.ServiceModel.Http.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.Http.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.Http.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\cs\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\de\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\es\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\fr\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\it\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ja\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ko\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\pl\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ru\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\tr\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.NetFramingBase.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\cs\System.ServiceModel.NetTcp.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\de\System.ServiceModel.NetTcp.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\es\System.ServiceModel.NetTcp.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\fr\System.ServiceModel.NetTcp.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\it\System.ServiceModel.NetTcp.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ja\System.ServiceModel.NetTcp.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ko\System.ServiceModel.NetTcp.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\pl\System.ServiceModel.NetTcp.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.NetTcp.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ru\System.ServiceModel.NetTcp.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\tr\System.ServiceModel.NetTcp.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.NetTcp.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.NetTcp.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\cs\System.ServiceModel.Primitives.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\de\System.ServiceModel.Primitives.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\es\System.ServiceModel.Primitives.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\fr\System.ServiceModel.Primitives.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\it\System.ServiceModel.Primitives.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ja\System.ServiceModel.Primitives.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ko\System.ServiceModel.Primitives.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\pl\System.ServiceModel.Primitives.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\pt-BR\System.ServiceModel.Primitives.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\ru\System.ServiceModel.Primitives.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\tr\System.ServiceModel.Primitives.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\zh-Hans\System.ServiceModel.Primitives.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\zh-Hant\System.ServiceModel.Primitives.resources.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.OleDb.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\obj\Debug\net8.0-windows\ML math image process.csproj.AssemblyReference.cache
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\obj\Debug\net8.0-windows\ML_math_image_process.Form1.resources
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\obj\Debug\net8.0-windows\ML math image process.csproj.GenerateResource.cache
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\obj\Debug\net8.0-windows\ML math image process.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\obj\Debug\net8.0-windows\ML math image process.AssemblyInfoInputs.cache
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\obj\Debug\net8.0-windows\ML math image process.AssemblyInfo.cs
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\obj\Debug\net8.0-windows\ML math image process.csproj.CoreCompileInputs.cache
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\obj\Debug\net8.0-windows\ML math image process.sourcelink.json
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\obj\Debug\net8.0-windows\ML math .9C474F98.Up2Date
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\obj\Debug\net8.0-windows\ML math image process.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\obj\Debug\net8.0-windows\refint\ML math image process.dll
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\obj\Debug\net8.0-windows\ML math image process.pdb
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\obj\Debug\net8.0-windows\ML math image process.genruntimeconfig.cache
+C:\Users\moham\Downloads\7-8-9-ve-10.-devler-main\7-8-9-ve-10.-devler-main\ML-math-image-process-main\ML math image process\obj\Debug\net8.0-windows\ref\ML math image process.dll
